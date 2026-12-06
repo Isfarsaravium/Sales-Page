@@ -586,7 +586,18 @@
   .f-links{display:flex;flex-wrap:wrap;gap:12px 30px;}
   .f-links a{font-size:14px;color:var(--fg-3);transition:color .3s;}
   .f-links a:hover{color:var(--blue-lt);}
-  .f-bot{border-top:1px solid var(--line);padding:22px 0 30px;font-size:12.5px;color:var(--fg-3);}
+  .f-bot{
+    border-top:1px solid var(--line);
+    padding:22px 0 30px;
+    font-size:12.5px;
+    color:var(--fg-3);
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 24px;
+    justify-content:space-between;
+    align-items:center;
+  }
+  .f-disc{max-width:640px;line-height:1.55;color:var(--fg-3);}
 
   /* giant wordmark */
   .f-banner{position:relative;padding:12px 0 34px;}
@@ -683,9 +694,8 @@
     <a href="#" class="nav-logo"><img src="Saravium-Logo.png" alt="Saravium"></a>
     <nav class="nav-mid">
       <a href="#clients">Clients</a>
-      <a href="#platforms">Platforms</a>
+      <a href="#fit">Who It's For</a>
       <a href="#process">Process</a>
-      <a href="#founder">Founder</a>
     </nav>
     <a href="#book" class="btn btn-sm">Book a Call <span class="arw">→</span></a>
   </div>
@@ -909,7 +919,10 @@ Cal.config.forwardQueryParams = true;
     <div class="f-word" id="fWord" role="img" aria-label="Saravium">SARAVIUM</div>
   </div>
   <div class="wrap">
-    <div class="f-bot">© 2026 Saravium. All rights reserved.</div>
+    <div class="f-bot">
+      <span>© 2026 Saravium. All rights reserved.</span>
+      <span class="f-disc">This website is not affiliated with Meta Platforms, Inc. or Meta Inc.</span>
+    </div>
   </div>
 </footer>
 
@@ -919,8 +932,6 @@ Cal.config.forwardQueryParams = true;
     {img:"10k with AI.png", name:"10k With AI", role:"Skool Community"},
     {img:"Adam.jpg", name:"Adam", role:"AI Educator"},
     {img:"AI Hustlers Logo.png", name:"AI Hustlers", role:"Skool Community"},
-    {img:"AI Business Builders Logo.png", name:"AI Business Builders", role:"Skool Community"},
-    {img:"Damian Maliaros.jpg", name:"Damian Maliaros", role:"AI Educator"},
     {img:"Eric Tech.jpg", name:"Eric Tech", role:"AI Educator"},
     {img:"Elliiot Image.jpg", name:"Elliot", role:"AI Educator"},
     {img:"Noah.jpg", name:"Noah", role:"AI Educator"},
